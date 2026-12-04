@@ -1,4 +1,4 @@
-@AGENTS.md
+
 
 <!-- BEGIN:nextjs-agent-rules -->
 
